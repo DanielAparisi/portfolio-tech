@@ -25,8 +25,8 @@ export const profile = {
 		en: 'Software Engineering Student · UPM',
 	},
 	tagline: {
-		es: 'Desarrollador junior en primer curso, aprendiendo construyendo cosas reales. Actualmente centrado en el desarrollo web — con muchas ganas de seguir creciendo.',
-		en: 'Junior developer in my first year, learning by building real things. Currently focused on web development — eager to keep growing.',
+		es: 'Desarrollador junior en segundo curso, aprendiendo construyendo cosas reales. Actualmente centrado en el desarrollo web — con muchas ganas de seguir creciendo.',
+		en: 'Junior developer in my second year, learning by building real things. Currently focused on web development — eager to keep growing.',
 	},
 	email: 'daniel.aparisi.lozano@gmail.com',
 	github: 'https://github.com/DanielAparisi',
@@ -36,8 +36,8 @@ export const profile = {
 
 export const about: Localized[] = [
 	{
-		es: 'Estudiante de Ingeniería de Software en la Universidad Politécnica de Madrid (1er curso).',
-		en: 'Software Engineering student at the Universidad Politécnica de Madrid (1st year).',
+		es: 'Estudiante de Ingeniería de Software en la Universidad Politécnica de Madrid (2º curso).',
+		en: 'Software Engineering student at the Universidad Politécnica de Madrid (2nd year).',
 	},
 	{
 		es: 'He construido proyectos completos de principio a fin — webs para una ingeniería, un restaurante o un gimnasio — con demos desplegadas en Netlify.',
