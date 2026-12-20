@@ -1,46 +1,34 @@
-# Astro Starter Kit: Basics
+# Portfolio Tech — Daniel Aparisi
 
-```sh
-npm create astro@latest -- --template basics
+Portfolio personal de desarrollo web con estética de terminal, bilingüe (español / inglés) y diseño responsivo.
+
+## Stack tecnológico
+
+- **Astro 7** + **TypeScript**
+- **Tailwind CSS v4** (`@tailwindcss/vite`)
+- **JetBrains Mono** (`@fontsource-variable/jetbrains-mono`)
+- **@astrojs/sitemap** y **Prettier** (`prettier-plugin-astro`)
+- Despliegue configurado para **Netlify** (`netlify.toml`)
+
+## Características
+
+- Secciones principales: Hero (`whoami`), Sobre mí, Stack técnico, Proyectos, Trayectoria y Contacto.
+- Soporte multiidioma (`es` / `en`) centralizado en `src/data/site.ts`.
+- Interfaz inspirada en terminal (`TerminalChrome`, `CommandLabel`, `GridBackground`).
+
+## Puesta en marcha
+
+```bash
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+### Scripts disponibles
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Comando | Descripción |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo local |
+| `npm run check` | Verificación de tipos y plantillas con `astro check` |
+| `npm run build` | Verificación (`astro check`) y build de producción |
+| `npm run preview` | Vista previa del build generado |
+| `npm run format` | Formateo de código con Prettier |
